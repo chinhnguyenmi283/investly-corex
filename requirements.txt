@@ -1,0 +1,8 @@
+nicegui>=1.4.0
+pandas
+sqlmodel
+vnstock
+beautifulsoup4
+requests
+google-generativeai
+python-dotenv

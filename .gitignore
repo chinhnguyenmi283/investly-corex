@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Môi trường ảo, bảo mật
+.env
+venv/
+env/
+
+# IDE và hệ thống
+.vscode/
+.DS_Store
+.idea/
+
+# Database và Dữ liệu quét được (Không đưa lên Git)
+data/
+data.db
+*.md
+
+# Notebooks caches
+.ipynb_checkpoints/
