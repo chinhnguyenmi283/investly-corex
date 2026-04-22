@@ -1,6 +1,6 @@
 # Investly - Vietnam Stock Market Dashboard
 
-Investly is a modern, real-time web dashboard for tracking and analyzing the Vietnam Stock Market. Built with a sleek, Apple-inspired UI (using NiceGUI and TailwindCSS), the platform provides advanced visualizations, live data fetching through `vnstock3`, and AI-integrated sentiment analysis tools.
+Investly is a modern, real-time web dashboard for tracking and analyzing the Vietnam Stock Market. Built with a sleek, UI (using NiceGUI and TailwindCSS), the platform provides advanced visualizations, live data fetching through `vnstock3`, and AI-integrated sentiment analysis tools.
 
 ## ✨ Key Features
 
